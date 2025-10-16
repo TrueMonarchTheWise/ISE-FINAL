@@ -1,1 +1,1 @@
-# ISE-FINAL
+# This program is is a Weather Project application that combines API access for weather data, CSV logging, and local data processing to provide a command-line interface for viewing historical and forecast weather, and calculating daily averages.
